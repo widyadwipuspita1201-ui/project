@@ -112,10 +112,10 @@ Laporan lengkap:
 - Laporan_SkinCek.pdf
 - Laporan_SkinCek.docx
 Pembuat
-Nama: Isi nama kamu
+Nama: Widya Dwi Puspita
 
-NIM: Isi NIM kamu
+NIM: 202512041
 
-Kelas: Isi kelas atau mata kuliah
+Kelas: Pagi
 
 Dibuat menggunakan Python dan konsep OOP.
